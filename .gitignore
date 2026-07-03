@@ -1,0 +1,6 @@
+.build/
+.swiftpm/
+.DS_Store
+
+# notas personales, no públicas
+docs/
